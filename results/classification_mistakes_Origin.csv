@@ -1,0 +1,508 @@
+Make,Type,Year,Price,Origin,Predicted
+Kia,Cadenza,2019,,Gulf Arabic,Saudi
+Ford,Victoria,2010,,Saudi,Other
+Ford,Fusion,2014,,Gulf Arabic,Saudi
+Mercedes,C,2020,267000.0,Other,Gulf Arabic
+Audi,Q5,2010,,Saudi,Gulf Arabic
+Lexus,GS,2016,126500.0,Saudi,Gulf Arabic
+Lexus,ES,2009,,Saudi,Other
+Chevrolet,Blazer,2008,18000.0,Saudi,Other
+Dodge,Charger,2019,108000.0,Saudi,Other
+Kia,Carnival,2014,40000.0,Other,Saudi
+Chevrolet,Optra,2005,,Other,Saudi
+Ford,Explorer,2006,,Saudi,Other
+Cadillac,CT6,2017,175000.0,Saudi,Gulf Arabic
+Nissan,VTC,2002,,Gulf Arabic,Saudi
+Hyundai,Sonata,2013,27000.0,Other,Saudi
+Mercedes,S,2016,210000.0,Saudi,Gulf Arabic
+Toyota,Land Cruiser Pickup,2010,,Saudi,Gulf Arabic
+INFINITI,QX,2016,,Saudi,Other
+Porsche,Macan,2016,158000.0,Saudi,Other
+Chevrolet,Silverado,2013,,Saudi,Other
+Aston Martin,Vantage,2008,190000.0,Saudi,Gulf Arabic
+GMC,Sierra,2014,,Other,Saudi
+Mercedes,S,2013,,Gulf Arabic,Other
+Audi,A8,2014,,Saudi,Other
+Toyota,Corolla,2013,,Saudi,Gulf Arabic
+Cadillac,Other,2013,40000.0,Saudi,Other
+Mercedes,E,2017,142000.0,Saudi,Gulf Arabic
+GMC,Suburban,1999,,Saudi,Other
+Chevrolet,Blazer,2006,,Saudi,Other
+Toyota,Camry,2015,,Other,Saudi
+Land Rover,Range Rover,2009,,Saudi,Other
+Mazda,3,2007,,Saudi,Other
+Chevrolet,Caprice,2013,42000.0,Other,Saudi
+Ford,Explorer,2016,75000.0,Gulf Arabic,Saudi
+Audi,Q5,2018,155000.0,Saudi,Other
+Kia,Optima,2015,46000.0,Saudi,Gulf Arabic
+Nissan,Datsun,1995,,Gulf Arabic,Saudi
+Ford,Vego,2016,19000.0,Gulf Arabic,Saudi
+Mercedes,E,2018,155000.0,Saudi,Gulf Arabic
+GMC,Sierra,2015,98000.0,Saudi,Gulf Arabic
+Toyota,Avalon,2017,,Other,Saudi
+Dodge,Charger,2012,,Saudi,Other
+Hyundai,Azera,2016,86000.0,Other,Saudi
+Mercedes,CLA,2017,126500.0,Saudi,Gulf Arabic
+Ford,Explorer,2008,,Saudi,Other
+Honda,Accord,2018,85000.0,Saudi,Gulf Arabic
+Toyota,Camry,2015,48000.0,Saudi,Gulf Arabic
+Dodge,Durango,2009,,Saudi,Other
+Mercedes,C,2015,110000.0,Gulf Arabic,Other
+Lexus,LS,2015,200000.0,Other,Gulf Arabic
+Ford,Mustang,2007,28000.0,Saudi,Other
+GMC,Yukon,2011,,Saudi,Other
+Chevrolet,Abeka,2009,11000.0,Saudi,Other
+Lexus,ES,2013,66000.0,Saudi,Other
+Chevrolet,Lumina,2004,12500.0,Other,Saudi
+Mitsubishi,Pajero,2017,58000.0,Saudi,Gulf Arabic
+BMW,X,2009,35000.0,Saudi,Other
+Mercedes,S,2001,,Saudi,Other
+Ford,Other,2016,90000.0,Saudi,Other
+Mitsubishi,Pajero,2014,46500.0,Saudi,Gulf Arabic
+Mercedes,GL,2014,,Saudi,Other
+Toyota,Land Cruiser,2016,,Saudi,Gulf Arabic
+Toyota,Land Cruiser 70,2018,,Saudi,Gulf Arabic
+Toyota,Land Cruiser,2019,230000.0,Saudi,Gulf Arabic
+Toyota,Hilux,2018,91500.0,Saudi,Gulf Arabic
+Ford,Taurus,2015,,Saudi,Other
+GMC,Yukon,2015,75000.0,Other,Saudi
+Toyota,Land Cruiser,2005,50000.0,Saudi,Gulf Arabic
+Nissan,Datsun,1998,12000.0,Other,Saudi
+Honda,Accord,2016,,Other,Saudi
+Toyota,Camry,2015,48000.0,Saudi,Gulf Arabic
+Toyota,Hilux,2016,,Gulf Arabic,Saudi
+Ford,Flex,2015,,Saudi,Other
+Mercedes,S,2021,696000.0,Other,Gulf Arabic
+GAC,GS4,2019,,Saudi,Gulf Arabic
+Chevrolet,Trailblazer,2019,,Other,Saudi
+BMW,The 7,2012,45000.0,Gulf Arabic,Saudi
+Toyota,Camry,2015,,Saudi,Gulf Arabic
+Lexus,LS,2008,,Saudi,Gulf Arabic
+Toyota,Prado,2006,,Gulf Arabic,Saudi
+Toyota,Land Cruiser Pickup,2012,,Saudi,Gulf Arabic
+Maserati,Quattroporte,2010,,Saudi,Other
+Mitsubishi,ASX,2020,67000.0,Saudi,Gulf Arabic
+Toyota,Rav4,2018,77000.0,Saudi,Gulf Arabic
+Ford,Expedition,2004,,Saudi,Other
+Toyota,Hilux,2018,,Gulf Arabic,Saudi
+Lexus,LX,2013,145000.0,Saudi,Other
+Mitsubishi,Pajero,2017,65000.0,Saudi,Gulf Arabic
+Toyota,Hilux,2017,64000.0,Saudi,Gulf Arabic
+Nissan,Maxima,2017,,Saudi,Gulf Arabic
+Mercedes,C,2015,102000.0,Gulf Arabic,Saudi
+Ferrari,GTB 599 Fiorano,2008,280000.0,Saudi,Other
+Toyota,Rav4,2017,,Other,Saudi
+Renault,Koleos,2017,64000.0,Saudi,Gulf Arabic
+Chevrolet,Impala,2015,45000.0,Saudi,Other
+BMW,The 7,2004,,Saudi,Other
+Jaguar,XJ,2015,180000.0,Saudi,Gulf Arabic
+Chevrolet,Optra,2011,,Saudi,Other
+Toyota,Prado,2018,150000.0,Saudi,Gulf Arabic
+Chevrolet,Malibu,2018,46500.0,Saudi,Gulf Arabic
+BMW,X,2010,61000.0,Saudi,Other
+Mercedes,E,2017,155000.0,Other,Saudi
+Jaguar,F Type,2016,190000.0,Gulf Arabic,Other
+Ford,Explorer,2015,115000.0,Gulf Arabic,Other
+Rolls-Royce,Ghost,2016,620000.0,Saudi,Other
+Jeep,Wrangler,2014,89000.0,Saudi,Other
+GMC,Suburban,2003,,Saudi,Other
+Kia,Cerato,2015,28000.0,Saudi,Other
+Mazda,6,2016,,Other,Saudi
+INFINITI,QX,2017,70000.0,Gulf Arabic,Saudi
+Volkswagen,Tiguan,2012,25000.0,Other,Saudi
+Lincoln,Navigator,2016,115000.0,Saudi,Gulf Arabic
+GMC,Sierra,2015,87500.0,Other,Saudi
+Dodge,Charger,2012,,Saudi,Other
+Ford,Ranger,2015,65000.0,Saudi,Other
+Lexus,LX,2015,238000.0,Saudi,Gulf Arabic
+Ford,Expedition,2007,25000.0,Saudi,Other
+Ford,Fusion,2016,45000.0,Gulf Arabic,Saudi
+Toyota,Furniture,2019,,Other,Saudi
+Ford,Echo Sport,2015,,Other,Saudi
+Cadillac,Escalade,2007,,Saudi,Other
+Kia,Cerato,2016,34000.0,Gulf Arabic,Saudi
+Toyota,Land Cruiser,2011,,Saudi,Gulf Arabic
+Genesis,Prestige,2015,81000.0,Gulf Arabic,Saudi
+INFINITI,FX,2007,25000.0,Gulf Arabic,Other
+Kia,Sportage,2018,60000.0,Saudi,Gulf Arabic
+BYD,F3,2014,,Other,Saudi
+GMC,Yukon,2003,27000.0,Saudi,Other
+Chevrolet,Impala,2014,60000.0,Saudi,Gulf Arabic
+GMC,Sierra,2014,,Saudi,Other
+Chery,QQ,2012,11000.0,Saudi,Other
+Jeep,Grand Cherokee,2013,,Saudi,Other
+Ford,Victoria,2002,,Saudi,Other
+Mitsubishi,Pajero,2016,50000.0,Saudi,Gulf Arabic
+Chevrolet,Caprice,2002,,Saudi,Other
+Chevrolet,Caprice,2007,,Saudi,Other
+Honda,Accord,2014,45000.0,Saudi,Gulf Arabic
+Mercedes,E,2016,120000.0,Saudi,Gulf Arabic
+Nissan,Patrol,2019,225000.0,Saudi,Gulf Arabic
+Lexus,LX,2012,136000.0,Other,Gulf Arabic
+Kia,Optima,2017,47500.0,Saudi,Gulf Arabic
+Chrysler,Town and Country,2005,12000.0,Saudi,Other
+GMC,Suburban,1995,,Saudi,Other
+Toyota,Land Cruiser,2019,236000.0,Saudi,Gulf Arabic
+Lexus,LX,1998,,Saudi,Other
+BMW,The 7,2016,160000.0,Saudi,Gulf Arabic
+Toyota,Land Cruiser Pickup,2016,,Saudi,Gulf Arabic
+Lexus,GX,2015,126000.0,Saudi,Gulf Arabic
+Ford,Victoria,2010,,Saudi,Other
+HAVAL,H2,2020,50000.0,Gulf Arabic,Saudi
+Dodge,Durango,2011,,Saudi,Other
+Toyota,Land Cruiser,2016,200000.0,Gulf Arabic,Saudi
+Toyota,Cressida,1991,5000.0,Other,Saudi
+Lexus,ES,2021,,Saudi,Other
+Toyota,Hilux,2015,60000.0,Saudi,Gulf Arabic
+Toyota,Land Cruiser,2013,,Saudi,Gulf Arabic
+Toyota,Camry,2015,50000.0,Gulf Arabic,Saudi
+Hyundai,H1,2012,25000.0,Saudi,Other
+Hyundai,Senta fe,2017,,Gulf Arabic,Saudi
+Chevrolet,Other,2009,,Other,Saudi
+Chevrolet,Impala,2018,67000.0,Gulf Arabic,Saudi
+Toyota,Hilux,2018,85000.0,Saudi,Gulf Arabic
+Land Rover,Other,2013,,Saudi,Other
+Mercedes,E,2017,226000.0,Gulf Arabic,Other
+Mercedes,S,2015,220000.0,Gulf Arabic,Other
+Nissan,Datsun,2014,,Other,Saudi
+Hyundai,Tucson,2014,,Gulf Arabic,Other
+Toyota,Land Cruiser,1999,40000.0,Saudi,Other
+Chevrolet,Tahoe,2017,135000.0,Saudi,Gulf Arabic
+Lexus,LS,2018,298000.0,Gulf Arabic,Other
+Honda,Accord,2017,82000.0,Saudi,Gulf Arabic
+Toyota,Prado,2005,30000.0,Gulf Arabic,Saudi
+Hyundai,Accent,2017,27000.0,Gulf Arabic,Saudi
+Nissan,Sunny,2019,29000.0,Gulf Arabic,Saudi
+Dodge,Charger,2014,,Saudi,Other
+Hyundai,Sonata,2008,12000.0,Other,Saudi
+Ford,Edge,2011,60000.0,Saudi,Other
+Toyota,Rav4,2017,75000.0,Saudi,Gulf Arabic
+Toyota,Corolla,2020,75000.0,Gulf Arabic,Saudi
+Lexus,IS,2005,50000.0,Saudi,Other
+Toyota,FJ,2016,88000.0,Saudi,Gulf Arabic
+Mitsubishi,Pajero,2016,,Saudi,Gulf Arabic
+Peugeot,Partner,2015,25000.0,Gulf Arabic,Saudi
+Ford,Taurus,2014,57000.0,Gulf Arabic,Saudi
+Chevrolet,Blazer,2008,15000.0,Saudi,Other
+Chevrolet,Camaro,2011,,Other,Saudi
+Mercedes,E,2020,265000.0,Saudi,Gulf Arabic
+Lexus,ES,2015,78000.0,Gulf Arabic,Other
+Chevrolet,Tahoe,2016,130000.0,Gulf Arabic,Saudi
+Kia,Rio,2011,,Other,Saudi
+Toyota,Corolla,2020,1872.0,Gulf Arabic,Saudi
+Honda,Odyssey,2009,38000.0,Other,Saudi
+Toyota,Hilux,2017,70000.0,Saudi,Gulf Arabic
+Mercedes,S,2015,200000.0,Saudi,Gulf Arabic
+Ford,F150,2018,195000.0,Saudi,Gulf Arabic
+Lexus,ES,2015,80000.0,Saudi,Gulf Arabic
+Mercury,Grand Marquis,2011,27000.0,Saudi,Other
+Mercedes,S,2007,45000.0,Saudi,Other
+Lexus,LX,2012,150000.0,Saudi,Other
+Mercedes,E,2018,245000.0,Gulf Arabic,Other
+Lexus,GX,2018,,Gulf Arabic,Saudi
+Audi,A8,2013,,Saudi,Other
+GMC,Sierra,2000,10000.0,Gulf Arabic,Saudi
+BMW,The 7,2016,,Saudi,Gulf Arabic
+Toyota,Camry,2005,,Other,Saudi
+Ford,Explorer,2010,,Saudi,Other
+Ford,Edge,2013,,Gulf Arabic,Other
+Lexus,LX,2019,,Saudi,Gulf Arabic
+Lexus,IS,2018,166000.0,Saudi,Gulf Arabic
+Kia,Optima,2014,,Other,Saudi
+Lexus,IS,2020,197000.0,Gulf Arabic,Other
+Audi,A8,2016,165000.0,Saudi,Gulf Arabic
+Chrysler,Grand Voyager,2006,,Saudi,Other
+Mercedes,E,2016,98000.0,Other,Gulf Arabic
+Hyundai,Sonata,2011,18000.0,Saudi,Other
+Mercedes,Maybach,2019,,Saudi,Other
+Toyota,Other,2014,,Saudi,Gulf Arabic
+Cadillac,Escalade,2009,50000.0,Saudi,Other
+Chevrolet,Malibu,2014,27000.0,Saudi,Other
+Hyundai,Elantra,2006,7000.0,Saudi,Other
+GMC,Yukon,2009,,Saudi,Other
+GMC,Yukon,2007,,Other,Saudi
+Ford,Flex,2017,67000.0,Gulf Arabic,Saudi
+Honda,Accord,2016,,Saudi,Gulf Arabic
+GMC,Yukon,2008,,Saudi,Other
+Lexus,ES,2016,102000.0,Other,Gulf Arabic
+GMC,Yukon,2016,145000.0,Saudi,Other
+Other,Other,2009,,Saudi,Other
+BMW,The 7,2018,230000.0,Saudi,Gulf Arabic
+Toyota,Hilux,2013,55000.0,Saudi,Gulf Arabic
+Nissan,Pathfinder,2005,,Saudi,Other
+Land Rover,Range Rover,2015,165000.0,Saudi,Gulf Arabic
+Lexus,LS,2008,,Saudi,Other
+Toyota,Camry,2002,,Other,Saudi
+Toyota,Land Cruiser,2019,255000.0,Saudi,Gulf Arabic
+Chrysler,C300,2013,48000.0,Saudi,Other
+Hyundai,H1,2018,63000.0,Other,Saudi
+Toyota,Prado,2016,120000.0,Saudi,Gulf Arabic
+INFINITI,G,2007,,Gulf Arabic,Other
+Lexus,LX,2020,,Other,Gulf Arabic
+Nissan,Armada,2007,,Saudi,Other
+Chevrolet,Silverado,2016,95000.0,Saudi,Gulf Arabic
+MINI,Copper,2016,83000.0,Gulf Arabic,Other
+Toyota,Land Cruiser,2015,175000.0,Saudi,Gulf Arabic
+Chevrolet,Suburban,1994,11000.0,Saudi,Other
+Mercedes,C,2017,169500.0,Saudi,Gulf Arabic
+Dodge,Challenger,2012,35000.0,Saudi,Other
+Ford,Explorer,2014,60000.0,Saudi,Other
+MINI,Copper,2016,80000.0,Gulf Arabic,Saudi
+Toyota,Hilux,2015,60000.0,Saudi,Gulf Arabic
+Toyota,Hilux,2017,78000.0,Saudi,Gulf Arabic
+Chevrolet,Lumina,2003,,Saudi,Other
+Lincoln,MKX,2007,,Saudi,Other
+Toyota,Hilux,2016,60000.0,Gulf Arabic,Saudi
+Toyota,Land Cruiser Pickup,2016,,Other,Gulf Arabic
+Audi,Q5,2012,31000.0,Saudi,Other
+Suzuki,D'max,2001,7000.0,Other,Saudi
+Ford,Van,2002,,Saudi,Other
+Land Rover,Range Rover,2015,190000.0,Saudi,Other
+Kia,Rio,2011,,Other,Saudi
+Mitsubishi,Pajero,2016,64000.0,Saudi,Gulf Arabic
+GMC,Yukon,2020,185000.0,Saudi,Gulf Arabic
+GMC,Suburban,2005,25000.0,Saudi,Other
+Toyota,Camry,2016,60000.0,Other,Saudi
+Mitsubishi,Pajero,2017,,Gulf Arabic,Saudi
+Toyota,Camry,2017,63000.0,Saudi,Gulf Arabic
+Toyota,Prado,2006,33000.0,Saudi,Gulf Arabic
+Land Rover,Range Rover,2014,250000.0,Saudi,Gulf Arabic
+Bentley,Flying Spur,2011,100000.0,Saudi,Other
+Mercedes,G,2014,245000.0,Saudi,Gulf Arabic
+Kia,Optima,2020,,Gulf Arabic,Saudi
+Audi,A3,2016,68000.0,Saudi,Gulf Arabic
+Toyota,Previa,2015,45000.0,Gulf Arabic,Saudi
+Kia,Optima,2014,50000.0,Saudi,Gulf Arabic
+Hyundai,Elantra,2016,,Other,Saudi
+Mercedes,CLS,2007,33000.0,Saudi,Other
+Mitsubishi,Pajero,2015,,Other,Saudi
+Ford,Explorer,2015,65000.0,Saudi,Other
+Toyota,Land Cruiser,2003,51000.0,Saudi,Gulf Arabic
+Toyota,Prado,2016,108000.0,Saudi,Gulf Arabic
+GMC,Yukon,2013,80000.0,Saudi,Gulf Arabic
+BMW,The 7,2014,90000.0,Gulf Arabic,Saudi
+Toyota,Innova,2015,46000.0,Gulf Arabic,Saudi
+Peugeot,301,2014,12000.0,Saudi,Other
+Jaguar,F Type,2018,235000.0,Saudi,Gulf Arabic
+Toyota,Camry,2019,85000.0,Saudi,Gulf Arabic
+Ford,F150,2020,155000.0,Gulf Arabic,Other
+Chevrolet,Caprice,2015,,Other,Saudi
+Kia,Carnival,2016,64000.0,Other,Gulf Arabic
+Toyota,Land Cruiser,2015,150000.0,Saudi,Gulf Arabic
+Toyota,Ciocca,2013,90000.0,Other,Gulf Arabic
+Volkswagen,Touareg,2015,69000.0,Saudi,Gulf Arabic
+Mercedes,E,2019,,Other,Saudi
+Nissan,Patrol,1990,,Gulf Arabic,Saudi
+Toyota,Land Cruiser,2013,,Saudi,Gulf Arabic
+Toyota,Land Cruiser,2019,,Saudi,Gulf Arabic
+Chrysler,300,2007,17000.0,Saudi,Other
+Toyota,Prado,2010,,Gulf Arabic,Saudi
+Mazda,6,2019,75000.0,Saudi,Gulf Arabic
+Ford,Taurus,2019,109000.0,Other,Gulf Arabic
+Chevrolet,Cruze,2014,24000.0,Saudi,Other
+Lexus,LX,2020,423000.0,Gulf Arabic,Saudi
+Ford,Explorer,2016,86000.0,Other,Gulf Arabic
+Mitsubishi,Pajero,2018,85000.0,Saudi,Gulf Arabic
+Toyota,Hilux,2016,57000.0,Gulf Arabic,Saudi
+Toyota,Hilux,2017,72000.0,Saudi,Gulf Arabic
+Ford,Marquis,2008,15000.0,Saudi,Other
+Toyota,Hilux,2018,78000.0,Saudi,Gulf Arabic
+Ford,Marquis,2006,,Saudi,Other
+Hyundai,Sonata,2016,,Saudi,Other
+Mazda,3,2018,46000.0,Gulf Arabic,Saudi
+Nissan,Sentra,2018,39000.0,Gulf Arabic,Saudi
+Toyota,Prado,2016,114500.0,Saudi,Gulf Arabic
+Mercedes,SLK,2013,,Gulf Arabic,Other
+Mercedes,S,2012,98000.0,Saudi,Other
+Audi,A6,2015,75000.0,Saudi,Gulf Arabic
+Kia,Cadenza,2020,,Saudi,Other
+Toyota,FJ,2015,115000.0,Saudi,Gulf Arabic
+Hyundai,Sonata,2015,,Other,Saudi
+BMW,The M,2020,385000.0,Saudi,Gulf Arabic
+Mitsubishi,Pajero,2018,82000.0,Saudi,Gulf Arabic
+Toyota,Prado,2017,130000.0,Gulf Arabic,Saudi
+Nissan,Navara,2009,,Saudi,Other
+Toyota,4Runner,2013,,Saudi,Gulf Arabic
+Ford,Taurus,2016,65000.0,Saudi,Other
+Mercedes,S,2017,310000.0,Saudi,Other
+Lexus,LX,2010,,Saudi,Other
+Honda,Odyssey,2012,,Saudi,Gulf Arabic
+Toyota,Camry,2007,16500.0,Gulf Arabic,Other
+Ford,Explorer,2013,83500.0,Saudi,Gulf Arabic
+Kia,Cerato,2013,18000.0,Saudi,Other
+Hyundai,Elantra,2015,38000.0,Gulf Arabic,Saudi
+Toyota,Rav4,2015,,Other,Saudi
+Toyota,Land Cruiser,2020,,Saudi,Gulf Arabic
+Land Rover,Range Rover,2014,230000.0,Saudi,Gulf Arabic
+Chevrolet,Malibu,2013,30000.0,Saudi,Other
+Mercedes,C,2014,79500.0,Saudi,Other
+Toyota,Hilux,2018,76500.0,Saudi,Gulf Arabic
+Ford,Edge,2017,81000.0,Saudi,Gulf Arabic
+Chevrolet,Suburban,2007,,Saudi,Other
+Ford,Marquis,2007,20500.0,Saudi,Other
+Mercedes,SLK,2013,,Gulf Arabic,Other
+Ford,F150,2017,140000.0,Saudi,Other
+Toyota,Hilux,2014,45000.0,Saudi,Gulf Arabic
+Ford,Victoria,2004,,Saudi,Other
+Mercedes,CLS,2014,110000.0,Saudi,Gulf Arabic
+Kia,Opirus,2008,,Saudi,Other
+Mercedes,C,2021,,Gulf Arabic,Saudi
+Lincoln,MKZ,2014,,Gulf Arabic,Other
+Mercedes,S,2011,98000.0,Saudi,Gulf Arabic
+Jeep,Grand Cherokee,2013,85000.0,Gulf Arabic,Other
+Toyota,Rav4,2018,1300.0,Saudi,Gulf Arabic
+GMC,Yukon,2002,10000.0,Other,Saudi
+Jaguar,F-Pace,2019,185000.0,Saudi,Gulf Arabic
+Chevrolet,Abeka,2008,14000.0,Saudi,Other
+Mercedes,C,2018,200000.0,Saudi,Other
+Ford,Flex,2015,,Saudi,Other
+Chevrolet,Impala,2014,45000.0,Saudi,Gulf Arabic
+Dodge,Durango,2011,40000.0,Saudi,Other
+Lexus,LX,2018,365000.0,Other,Gulf Arabic
+Maserati,Gamble,2015,150000.0,Saudi,Gulf Arabic
+Ford,Marquis,2010,,Saudi,Other
+Mitsubishi,Pajero,2016,56000.0,Saudi,Gulf Arabic
+Land Rover,Range Rover,2020,610000.0,Other,Saudi
+Jeep,Wrangler,2016,,Saudi,Other
+Toyota,Camry,2003,,Other,Saudi
+Nissan,Altima,2018,65000.0,Saudi,Gulf Arabic
+Lexus,RX,2016,130000.0,Gulf Arabic,Saudi
+Kia,Cadenza,2011,27500.0,Gulf Arabic,Other
+Geely,X7,2017,45000.0,Saudi,Gulf Arabic
+BMW,The 7,2004,49000.0,Saudi,Other
+Lexus,ES,2017,129000.0,Gulf Arabic,Other
+Toyota,Camry,2017,,Gulf Arabic,Saudi
+Hyundai,Sonata,2016,63000.0,Gulf Arabic,Saudi
+Mercedes,GT,2020,456000.0,Other,Gulf Arabic
+Chevrolet,Tahoe,2011,,Saudi,Other
+Nissan,Patrol,2016,90000.0,Saudi,Gulf Arabic
+Lexus,LS,2003,,Saudi,Other
+Audi,A8,2015,180000.0,Saudi,Gulf Arabic
+BMW,The 7,2010,,Saudi,Other
+Toyota,Prado,2020,153000.0,Saudi,Gulf Arabic
+Hyundai,Elantra,2020,63000.0,Gulf Arabic,Saudi
+GMC,Yukon,2007,,Other,Saudi
+Land Rover,Range Rover,2014,,Gulf Arabic,Saudi
+Toyota,Land Cruiser,2015,135000.0,Saudi,Gulf Arabic
+Mercedes,GLE,2020,375000.0,Saudi,Other
+Mazda,3,2017,39000.0,Saudi,Gulf Arabic
+Toyota,Land Cruiser,2019,255000.0,Saudi,Gulf Arabic
+Lexus,GS,2017,175000.0,Saudi,Other
+Lexus,ES,2019,195000.0,Saudi,Other
+Land Rover,Range Rover,2018,290000.0,Other,Gulf Arabic
+GMC,Terrain,2012,,Other,Saudi
+Chrysler,C300,2019,145000.0,Saudi,Gulf Arabic
+INFINITI,FX,2013,,Saudi,Gulf Arabic
+Chevrolet,Tahoe,2016,115500.0,Saudi,Other
+HAVAL,H9,2021,,Other,Saudi
+Land Rover,Range Rover,2016,176000.0,Gulf Arabic,Saudi
+Mercedes,S,2006,,Saudi,Other
+BMW,The 7,2011,,Gulf Arabic,Saudi
+Daihatsu,Terios,2010,,Saudi,Other
+Mitsubishi,Pajero,2007,,Saudi,Other
+Toyota,Hilux,2016,,Saudi,Gulf Arabic
+Toyota,Land Cruiser Pickup,2001,,Saudi,Gulf Arabic
+Dodge,Durango,2007,,Saudi,Other
+Toyota,Hilux,2015,,Saudi,Gulf Arabic
+Cadillac,Escalade,2011,,Saudi,Other
+Toyota,Land Cruiser,2012,120000.0,Saudi,Gulf Arabic
+Toyota,Land Cruiser Pickup,2020,,Saudi,Gulf Arabic
+Hyundai,Azera,2013,,Gulf Arabic,Saudi
+Mazda,6,2018,62000.0,Other,Gulf Arabic
+Toyota,Camry,2017,66000.0,Saudi,Gulf Arabic
+Chevrolet,Suburban,1999,,Saudi,Other
+Lexus,ES,2008,,Saudi,Other
+Kia,Cerato,2016,,Saudi,Other
+Mitsubishi,Pajero,2016,50000.0,Saudi,Gulf Arabic
+Dodge,Charger,2014,,Other,Saudi
+Toyota,Hilux,2017,,Gulf Arabic,Saudi
+MG,6,2014,23000.0,Gulf Arabic,Saudi
+Mercedes,S,2009,72000.0,Saudi,Other
+Toyota,Land Cruiser,2006,,Saudi,Gulf Arabic
+GMC,Yukon,2008,30000.0,Saudi,Other
+Chevrolet,Caprice,1995,4500.0,Other,Saudi
+Chrysler,C300,2005,20000.0,Saudi,Other
+GMC,Yukon,2016,,Other,Saudi
+BMW,The 7,2010,,Saudi,Gulf Arabic
+Kia,Cerato,2016,30000.0,Saudi,Gulf Arabic
+GMC,Acadia,2008,20000.0,Saudi,Other
+Ford,Mustang,2013,,Other,Saudi
+Mercedes,S,2009,,Saudi,Other
+Toyota,Land Cruiser 70,2016,,Saudi,Gulf Arabic
+Nissan,Gloria,1999,27500.0,Saudi,Gulf Arabic
+GMC,Yukon,2005,,Saudi,Other
+Toyota,Land Cruiser,2020,,Saudi,Gulf Arabic
+Mercedes,S,2006,,Saudi,Other
+Chevrolet,Tahoe,2012,,Other,Saudi
+Mercedes,S,2012,,Saudi,Other
+Audi,A6,2021,230000.0,Saudi,Gulf Arabic
+Audi,A8,2019,325000.0,Saudi,Gulf Arabic
+Ford,Explorer,2007,,Saudi,Other
+Lexus,LX,2015,,Saudi,Gulf Arabic
+GMC,Yukon,2007,65000.0,Saudi,Other
+Lexus,LS,2006,,Saudi,Other
+Renault,Symbol,2020,,Saudi,Other
+BMW,The 7,2003,34000.0,Saudi,Other
+Ford,Marquis,2007,,Saudi,Other
+Chrysler,C300,2007,,Other,Saudi
+Hyundai,Tucson,2016,57000.0,Other,Saudi
+Ford,Expedition,2013,,Gulf Arabic,Saudi
+Lexus,LX,2016,,Saudi,Gulf Arabic
+Toyota,Yaris,2017,,Other,Saudi
+Chevrolet,Aveo,2004,,Saudi,Other
+Toyota,Hilux,2016,63000.0,Saudi,Gulf Arabic
+Mitsubishi,Pajero,2015,,Saudi,Gulf Arabic
+Toyota,Corolla,2015,39000.0,Other,Gulf Arabic
+GMC,Yukon,2010,32000.0,Gulf Arabic,Saudi
+Toyota,Camry,2017,65000.0,Saudi,Gulf Arabic
+Toyota,Hilux,2018,79500.0,Saudi,Gulf Arabic
+Ford,Marquis,2009,22000.0,Saudi,Other
+Toyota,Innova,2015,43000.0,Gulf Arabic,Saudi
+Ford,Victoria,2011,55000.0,Saudi,Other
+Jaguar,XF,2015,65000.0,Saudi,Other
+Mercedes,S,2007,45000.0,Saudi,Other
+Toyota,Land Cruiser,1999,,Saudi,Gulf Arabic
+Lexus,IS,2020,,Gulf Arabic,Saudi
+Chevrolet,Tahoe,2008,,Saudi,Other
+Chrysler,C300,2018,123000.0,Saudi,Gulf Arabic
+Ford,Mustang,2015,85000.0,Gulf Arabic,Other
+Lincoln,MKX,2017,125000.0,Saudi,Other
+Toyota,Land Cruiser,2015,,Saudi,Gulf Arabic
+Land Rover,Range Rover,2016,288000.0,Saudi,Gulf Arabic
+Mitsubishi,Pajero,2016,61500.0,Saudi,Gulf Arabic
+Lexus,LX,2015,165000.0,Saudi,Gulf Arabic
+Ford,Victoria,2008,16000.0,Saudi,Other
+Chevrolet,Caprice,2007,17000.0,Gulf Arabic,Other
+Honda,Accord,2014,45000.0,Saudi,Gulf Arabic
+Lexus,ES,2014,90000.0,Saudi,Other
+Toyota,Hilux,2015,55000.0,Saudi,Gulf Arabic
+Ford,Freestar,2005,,Saudi,Other
+Ford,Mustang,2016,89000.0,Gulf Arabic,Other
+Toyota,Land Cruiser,2020,275000.0,Saudi,Gulf Arabic
+Mercedes,E,1993,35000.0,Gulf Arabic,Other
+Chevrolet,Malibu,2018,68000.0,Saudi,Gulf Arabic
+Toyota,Innova,2018,85000.0,Saudi,Gulf Arabic
+Porsche,Cayenne,2017,210000.0,Gulf Arabic,Other
+Chevrolet,Spark,2017,,Other,Saudi
+Ford,Victoria,2004,,Saudi,Other
+Toyota,Land Cruiser,2020,210000.0,Saudi,Gulf Arabic
+Honda,Accord,2010,30000.0,Other,Saudi
+Toyota,Land Cruiser,2009,,Gulf Arabic,Saudi
+Bentley,Flying Spur,2010,175000.0,Saudi,Other
+Aston Martin,DB9,2010,180000.0,Saudi,Other
+Toyota,Hilux,2020,,Saudi,Gulf Arabic
+Toyota,Land Cruiser,2016,,Saudi,Gulf Arabic
+Mercedes,C,2017,270000.0,Saudi,Other
+Mercedes,E,2016,110000.0,Saudi,Gulf Arabic
+Nissan,Pathfinder,2006,15000.0,Other,Saudi
+Kia,Rio,2015,,Saudi,Other
+Ford,Fusion,2016,46000.0,Gulf Arabic,Saudi
+Toyota,Land Cruiser,2013,135000.0,Saudi,Gulf Arabic
+Other,Other,1992,,Saudi,Other
+Mercedes,E,2019,160000.0,Saudi,Gulf Arabic
+Mercedes,GL,2015,145000.0,Saudi,Gulf Arabic
+Toyota,Land Cruiser,2020,305000.0,Saudi,Gulf Arabic
+Ford,Mustang,2015,85000.0,Other,Saudi
+Mazda,CX9,2016,68000.0,Gulf Arabic,Other
+Kia,Rio,2017,26000.0,Other,Saudi
+Audi,A6,2016,,Saudi,Gulf Arabic

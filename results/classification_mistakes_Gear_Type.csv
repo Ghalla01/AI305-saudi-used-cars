@@ -1,0 +1,88 @@
+Make,Type,Year,Price,Gear_Type,Predicted
+Toyota,Yaris,2008,,Automatic,Manual
+Toyota,Land Cruiser,2000,30000.0,Automatic,Manual
+Isuzu,D-MAX,2020,,Automatic,Manual
+Chevrolet,Optra,2005,,Manual,Automatic
+Nissan,Navara,2013,,Automatic,Manual
+Toyota,Corolla,2013,,Manual,Automatic
+Toyota,Furniture,2015,,Manual,Automatic
+Ford,Mustang,2007,28000.0,Manual,Automatic
+Mercedes,GL,2014,,Manual,Automatic
+Toyota,Land Cruiser,2003,,Automatic,Manual
+Toyota,Hilux,2016,,Automatic,Manual
+Toyota,Prado,2006,,Automatic,Manual
+Toyota,Camry,2005,,Automatic,Manual
+Nissan,Maxima,2002,12000.0,Automatic,Manual
+Nissan,Patrol,2009,70000.0,Manual,Automatic
+Toyota,Camry,2005,22000.0,Manual,Automatic
+Mercedes,E,2017,155000.0,Manual,Automatic
+Toyota,FJ,2014,,Manual,Automatic
+Chevrolet,Colorado,2013,23000.0,Manual,Automatic
+Ford,Ranger,2015,65000.0,Manual,Automatic
+Toyota,Land Cruiser,2016,160000.0,Manual,Automatic
+Toyota,Camry,2010,,Automatic,Manual
+Chery,QQ,2012,11000.0,Manual,Automatic
+Suzuki,Other,2014,,Manual,Automatic
+Nissan,Sunny,2011,15000.0,Automatic,Manual
+Suzuki,Grand Vitara,2013,35000.0,Manual,Automatic
+Nissan,Navara,2015,50000.0,Manual,Automatic
+Fiat,Fiorino,2017,,Manual,Automatic
+Chevrolet,Other,2009,,Manual,Automatic
+Toyota,Land Cruiser,1999,40000.0,Manual,Automatic
+Toyota,Innova,2016,56000.0,Manual,Automatic
+Toyota,Hilux,2019,105000.0,Automatic,Manual
+Nissan,Bus Urvan,2017,66000.0,Manual,Automatic
+Toyota,Land Cruiser,2007,30000.0,Automatic,Manual
+Peugeot,Partner,2015,25000.0,Manual,Automatic
+Mercedes,A,2020,,Manual,Automatic
+Toyota,Rav4,2001,14000.0,Automatic,Manual
+Kia,Rio,2011,,Manual,Automatic
+Toyota,Prado,2012,,Automatic,Manual
+Nissan,VTC,2016,,Manual,Automatic
+GMC,Sierra,2000,10000.0,Automatic,Manual
+Renault,Duster,2016,18000.0,Automatic,Manual
+Hyundai,Accent,2018,27000.0,Manual,Automatic
+Toyota,Other,2014,,Automatic,Manual
+Hyundai,Elantra,2006,7000.0,Automatic,Manual
+Ford,Ranger,2015,45000.0,Manual,Automatic
+Nissan,Pathfinder,2005,,Manual,Automatic
+Toyota,Camry,2002,,Automatic,Manual
+Nissan,Sunny,2009,11000.0,Automatic,Manual
+Toyota,Camry,2016,,Automatic,Manual
+Toyota,Camry,2012,,Automatic,Manual
+Toyota,Innova,2015,46000.0,Automatic,Manual
+Toyota,Land Cruiser,2013,75000.0,Manual,Automatic
+Toyota,Prado,2010,,Manual,Automatic
+Chevrolet,Caprice,2009,15000.0,Manual,Automatic
+Toyota,Hilux,2018,,Automatic,Manual
+Toyota,Rav4,2011,25000.0,Manual,Automatic
+Nissan,Navara,2015,40000.0,Automatic,Manual
+Toyota,Camry,2007,22000.0,Automatic,Manual
+Toyota,Land Cruiser,2004,65000.0,Manual,Automatic
+Toyota,4Runner,2013,,Manual,Automatic
+Geely,EC7,2014,,Manual,Automatic
+Toyota,Camry,2003,,Manual,Automatic
+Toyota,Hilux,2019,135000.0,Automatic,Manual
+Toyota,Furniture,2009,,Automatic,Manual
+Toyota,Land Cruiser,2012,120000.0,Manual,Automatic
+Renault,Fluence,2016,23000.0,Automatic,Manual
+Nissan,Gloria,1999,27500.0,Automatic,Manual
+Toyota,Hilux,2020,,Manual,Automatic
+Lexus,LS,2006,,Manual,Automatic
+Toyota,Furniture,2010,38000.0,Manual,Automatic
+Chevrolet,Aveo,2004,,Manual,Automatic
+Nissan,Altima,1993,,Manual,Automatic
+Peugeot,Partner,2016,22000.0,Manual,Automatic
+Isuzu,D-MAX,2020,,Automatic,Manual
+Suzuki,APV,2017,30000.0,Manual,Automatic
+Toyota,Hilux,2014,,Automatic,Manual
+Toyota,Yaris,2016,23000.0,Manual,Automatic
+Toyota,Land Cruiser,1999,,Manual,Automatic
+Honda,Other,2005,20000.0,Manual,Automatic
+Toyota,Land Cruiser,2015,,Manual,Automatic
+Mercedes,GLC,2017,155000.0,Manual,Automatic
+Toyota,Hilux,2016,,Automatic,Manual
+Toyota,Camry,2001,15000.0,Automatic,Manual
+Nissan,VTC,2015,75000.0,Manual,Automatic
+Zhengzhou,Pick up,2020,35000.0,Manual,Automatic
+Ford,Mustang,2015,85000.0,Manual,Automatic
