@@ -1,0 +1,7 @@
+# virtual environment (Lab 11 naming: yourname_env)
+*_env/
+.venv/
+__pycache__/
+# made again by task1_eda.py
+data/train.csv
+data/test.csv
