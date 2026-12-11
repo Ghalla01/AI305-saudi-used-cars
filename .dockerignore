@@ -1,0 +1,8 @@
+data/train.csv
+data/test.csv
+figures
+results
+__pycache__
+*.docx
+*.pptx
+.venv
